@@ -1,0 +1,20 @@
+{
+  "name": "formsmarts",
+  "package": "formsmarts",
+  "version": "1.0.0",
+  "title": "مكتبة formsmarts للغة APL",
+  "description": "مكتبة formsmarts للغة APL. كلمات عربية للغة APL تلف حزمة formsmarts.",
+  "entry": "formsmarts_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "formsmarts"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "formsmarts"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-formsmarts"
+}
